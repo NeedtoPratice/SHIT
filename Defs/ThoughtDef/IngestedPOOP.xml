@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<ThoughtDef>
+		<defName>IngestedPOOP</defName>
+		<showBubble>true</showBubble>
+		<icon>Things/POOP</icon>
+		<durationDays>5</durationDays>
+		<stages>
+			<li>
+				<label>ate POOP</label>
+				<description>OHHHHGGOOOODPPPLLLEAEAESESNOOOOOOOO</description>
+				<baseMoodEffect>-50</baseMoodEffect>
+			</li>
+		</stages>
+	</ThoughtDef>
+</Defs>

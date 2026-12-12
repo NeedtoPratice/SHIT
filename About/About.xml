@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
-  <name>Synthetic Human Induction Technology</name>
-  <author>NeedtoPratice</author>
-  <packageId>ntp.shit</packageId>
-  <supportedVersions>
-    <li>1.7</li>
-  </supportedVersions>
-  <modDependencies>
-    <li>
-      <packageId>Ludeon.RimWorld.Biotech</packageId>
-      <displayName>Biotech</displayName>
-    </li>
-  </modDependencies>
-  <loadAfter>
-    <li>Ludeon.RimWorld</li>
+	<name>Synthetic Human Induction Technology</name>
+	<author>NeedtoPratice</author>
+	<packageId>ntp.shit</packageId>
+	<supportedVersions>
+		<li>1.7</li>
+	</supportedVersions>
+	<modDependencies>
+		<li>
+			<packageId>Ludeon.RimWorld.Biotech</packageId>
+			<displayName>Biotech</displayName>
+		</li>
+	</modDependencies>
+	<loadAfter>
+		<li>Ludeon.RimWorld</li>
 		<li>Ludeon.RimWorld.biotech</li>
 		<li>brrainz.harmony</li>
-  </loadAfter>
-  <description>Add SHIT(Synthetic Human Induction Technology) and POOP(Physiological Organic Output Product) to RimWorld. </description> 
+	</loadAfter>
+	<description>Add SHIT(Synthetic Human Induction Technology) and POOP(Physiological Organic Output Product) to RimWorld. </description>
 </ModMetaData>

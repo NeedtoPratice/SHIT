@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<HediffDef>
+		<defName>SHITprogress</defName>
+		<label>SHIT progress</label>
+		<description>Progress of Synthetic Human Induction Technology. Pawns have a high chance of dying when the progress reaches 100%... but what will happen if they survive?</description>
+		<hediffClass>Hediff</hediffClass>
+		<defaultLabelColor>(0.70, 0.48, 0.27)</defaultLabelColor>
+		<initialSeverity>0.01</initialSeverity>
+		<maxSeverity>1</maxSeverity>
+		<alwaysShowSeverity>true</alwaysShowSeverity>
+		<everCurableByItem>false</everCurableByItem>
+		<stages>
+			<li>
+				<label>minor</label>
+				<minSeverity>0</minSeverity>
+				<painOffset>0.1</painOffset>
+				<statOffsets>
+					<MentalBreakThreshold>0.10</MentalBreakThreshold>
+				</statOffsets>
+			</li>
+			<li>
+				<label>moderate</label>
+				<minSeverity>0.25</minSeverity>
+				<painOffset>0.2</painOffset>
+				<capMods>
+					<li>
+						<capacity>Consciousness</capacity>
+						<postFactor>0.7</postFactor>
+					</li>
+				</capMods>
+				<statOffsets>
+					<MentalBreakThreshold>0.15</MentalBreakThreshold>
+				</statOffsets>
+			</li>
+			<li>
+				<label>major</label>
+				<minSeverity>0.5</minSeverity>
+				<painOffset>0.4</painOffset>
+				<capMods>
+					<li>
+						<capacity>Consciousness</capacity>
+						<postFactor>0.5</postFactor>
+					</li>
+				</capMods>
+				<statOffsets>
+					<MentalBreakThreshold>0.20</MentalBreakThreshold>
+				</statOffsets>
+			</li>
+			<li>
+				<label>extreme</label>
+				<minSeverity>0.75</minSeverity>
+				<painOffset>0.8</painOffset>
+				<capMods>
+					<li>
+						<capacity>Consciousness</capacity>
+						<postFactor>0.1</postFactor>
+					</li>
+				</capMods>
+				<statOffsets>
+					<MentalBreakThreshold>0.25</MentalBreakThreshold>
+				</statOffsets>
+			</li>
+		</stages>
+	</HediffDef>
+</Defs>

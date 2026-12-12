@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<ThingDef>
+		<defName>POOP</defName>
+		<label>Physiological Organic Output Product</label>
+		<description>Physiological Organic Output Product, also known as POOP, is a material produced by the human body. For some reason, most creatures do not like it.</description>
+		<category>Item</category>
+		<thingClass>ThingWithComps</thingClass>
+		<drawerType>MapMeshOnly</drawerType>
+		<useHitPoints>true</useHitPoints>
+		<healthAffectsPrice>false</healthAffectsPrice>
+		<selectable>true</selectable>
+		<stackLimit>10</stackLimit>
+		<drawGUIOverlay>true</drawGUIOverlay>
+		<tickerType>Rare</tickerType>
+		<possessionCount>5</possessionCount>
+		<socialPropernessMatters>true</socialPropernessMatters>
+		<alwaysHaulable>true</alwaysHaulable>
+		<pathCost>30</pathCost>
+		<allowedArchonexusCount>-1</allowedArchonexusCount>
+		<resourceReadoutPriority>Last</resourceReadoutPriority>
+		<graphicData>
+			<texPath>Things/POOP</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>0.85</drawSize>
+		</graphicData>
+		<statBases>
+			<MaxHitPoints>100</MaxHitPoints>
+			<DeteriorationRate>5</DeteriorationRate>
+			<Mass>1.00</Mass>
+			<Flammability>1.00</Flammability>
+			<Nutrition>1.00</Nutrition>
+			<Beauty>-10.00</Beauty>
+			<MarketValue>5</MarketValue>
+		</statBases>
+		<thingCategories>
+			<li>Foods</li>
+		</thingCategories>
+		<ingestible>
+			<foodType>Processed</foodType>
+			<preferability>DesperateOnlyForHumanlikes</preferability>
+			<canAutoSelectAsFoodForCaravan>false</canAutoSelectAsFoodForCaravan>
+			<nonDrugIngestibleWithoutFoodNeed>true</nonDrugIngestibleWithoutFoodNeed>
+			<specialThoughtDirect>IngestedPOOP</specialThoughtDirect>
+			<ingestSound>HemogenPack_Consume</ingestSound>
+			<outcomeDoers>
+				<li Class="IngestionOutcomeDoer_GiveHediff">
+					<hediffDef>SHITprogress</hediffDef>
+					<severity>0.1</severity>
+				</li>
+			</outcomeDoers>
+		</ingestible>
+		<comps>
+			<li Class="CompProperties_Forbiddable"/>
+		</comps>
+	</ThingDef>
+</Defs>

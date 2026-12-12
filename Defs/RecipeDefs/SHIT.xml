@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<RecipeDef ParentName="SurgeryFlesh">
+		<defName>SHIT</defName>
+		<label>SHIT</label>
+		<description>Main prosses of Synthetic Human Induction Technology. Feed pawn with POOP.</description>
+		<jobString>performing SHIT on TargetA.</jobString>
+		<workAmount>800</workAmount>
+		<hideBodyPartNames>true</hideBodyPartNames>
+		<targetsBodyPart>false</targetsBodyPart>
+		<anesthetize>false</anesthetize>
+		<workerClass>Recipe_AdministerIngestible</workerClass>
+		<recipeUsers>
+			<li>Human</li>
+		</recipeUsers>
+		<surgeryOutcomeEffect IsNull="True"/> <!-- Always succeeds -->
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>POOP</li>
+					</thingDefs>
+				</filter>
+			</li>
+		</ingredients>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>POOP</li>
+			</thingDefs>
+		</fixedIngredientFilter>
+	</RecipeDef>
+</Defs>
